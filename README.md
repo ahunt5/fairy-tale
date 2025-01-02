@@ -62,7 +62,7 @@ In this guided practice, you'll write CSS to style a text-focused HTML document.
 
    </details>
 
-5. Style the element with ID `the_bamboo_cutter` to have a bottom border that is `10px` thick, dotted, and green.
+5. Style the element with ID `the_bamboo_cutter` to have a bottom border that is `10px` wide, dotted, and green.
 
    <details>
    <summary>See Solution</summary>
