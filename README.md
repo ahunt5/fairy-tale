@@ -10,7 +10,7 @@ In this guided practice, you'll write CSS to style a text-focused HTML document.
 
 ## Instructions
 
-1. In the `head` of the `HTML` file, add a `link` to the `index.css` file.
+1. Create a new `index.css` file. In the `head` of the `HTML` file, add a `link` to the `index.css` file.
 
    <details>
    <summary>Show solution</summary>
